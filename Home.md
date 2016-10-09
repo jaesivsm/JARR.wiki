@@ -2,12 +2,12 @@
 
 ### User documentation
 
-* Readability
-* Filters
+* [Filters](https://github.com/jaesivsm/JARR/wiki/Filters)
+* Readability (soon)
 
 ### Internal
 
-* Crawler
-* Model
-* Interface
-* Contributing
+* Crawler (soon)
+* Model (soon)
+* Interface (soon)
+* Contributing (soon)
