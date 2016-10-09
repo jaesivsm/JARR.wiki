@@ -7,13 +7,13 @@ In the above example, all article which title contains `Apple`, `apple`, `iPhone
 ### How does it work 
 
 Filters are made of four attributes: 
-* their "pattern" (ie a string or a [regex](https://en.wikipedia.org/wiki/Regular_expression)) that will have to match to trigger the filter
+* their "pattern" (ie a string or a [regex](https://en.wikipedia.org/wiki/Regular_expression)) that will have to match to trigger the filter. String pattern are case insensitive but `regex` are.
 * their "trigger type", you can choose to trigger your filter by checking that 
    * the title exactly matches the pattern
    * the title contains the pattern 
    * one of the tags of the article is exactly the pattern
    * one of the tags contains the pattern 
-   * the title matches the regex defined by the pattern
+   * the title matches the `regex` defined by the pattern
 * you can choose to trigger the filter on a match of the pattern but also on a mismatch. This way you'll be able to invert the filter. For this choose "no match" instead of match.
 * their "action" which will be taken on a match (or on a mismatch if you selected "no match"):
    * mark the article as liked
@@ -24,4 +24,4 @@ Filters are made of four attributes:
 
 ![Filters edition](https://filer.1pxsolidblack.pl/public/jarr/wiki/filters_edit.png)
 
-As you can see on the screenshot above, you can add a new filters to your feed by clicking on the "+" sign. A new line will appear and you'll be able to remove it with the "-" sign.
+As you can see on the screenshot above, you can add a new filters to your feed by clicking on the `+` sign. A new line will appear and you'll be able to remove it with the `-` sign.
