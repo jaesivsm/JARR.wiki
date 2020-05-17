@@ -1,13 +1,8 @@
 # The JARR wiki
 
-### User documentation
+### How does it work ?
 
+* [Adding feeds](https://github.com/jaesivsm/JARR/wiki/Feeds)
+* [Categories](https://github.com/jaesivsm/JARR/wiki/Categories)
+* [Clusters](https://github.com/jaesivsm/JARR/wiki/Clusters)
 * [Filters](https://github.com/jaesivsm/JARR/wiki/Filters)
-* Readability (soon)
-
-### Internal
-
-* Crawler (soon)
-* Model (soon)
-* Interface (soon)
-* Contributing (soon)
